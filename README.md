@@ -50,13 +50,16 @@ properly.
 
 ### Blog
 
-- [How to Extract Frames from a Video (Without Installing FFmpeg)](https://blog.archisvaze.com/extract-frames-from-video)
-- [ArcDLP: An Open-Source Video Downloader That Actually Works](https://blog.archisvaze.com/arcdlp)
+- [Signing and Notarizing an Electron App for macOS: Everything I Learned](https://blog.archisvaze.com/electron-macos-signing-notarization)
+- [How to Sign and Notarize an Electron App on macOS (2027 Guide)](https://blog.archisvaze.com/electron-macos-signing-guide)
+- [How to Download a Whole Pinterest Board to Your Computer](https://blog.archisvaze.com/download-pinterest-board)
+- [Why Pins Disappear From Pinterest Boards, and How to Keep Them](https://blog.archisvaze.com/why-pinterest-pins-disappear)
+- [200+ People Paid $19 for My App. Here's What Sold It](https://blog.archisvaze.com/pinboard-200-customers)
 - [PinBoard](https://blog.archisvaze.com/pinboard)
-- [Texget App Review: An Insanely Powerful Widget App](https://blog.archisvaze.com/texget-app-review)
-- [Texget App Journey (Founder Story)](https://blog.archisvaze.com/founder-story)
-- [Whiteboard Fox: A Simple And Powerful Online Whiteboard for Collaboration](https://blog.archisvaze.com/whiteboard-fox)
-- [Dynamic Text Color Adjustment with React Hooks](https://blog.archisvaze.com/dynamic-text-color)
+- [How to Extract Frames from a Video (Without Installing FFmpeg)](https://blog.archisvaze.com/extract-frames-from-video)
+- [How to Send a PDF for Signature and Get It Signed on a Phone](https://blog.archisvaze.com/send-pdf-for-signature)
+- [There Are Hundreds of PDF Signing Apps. I Built Another One](https://blog.archisvaze.com/why-i-built-getpdfsigned)
+- [ArcDLP: An Open-Source Video Downloader That Actually Works](https://blog.archisvaze.com/arcdlp)
 
 ---
 
